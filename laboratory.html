@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brahma Refectories Advanced Brick Testing Laboratory - NABL accredited laboratory for comprehensive brick quality testing">
+    <meta name="keywords" content="brick testing laboratory, NABL accredited, brick quality testing, compressive strength test">
+    <title>Laboratory - Brahma Refectories</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="brick-loader"></div>
+            <h2 class="loader-text">Brahma Refectories</h2>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-cubes me-2"></i>
+                <span class="brand-text">Brahma Refectories</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="laboratory.html">Laboratory</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="process.html">Process</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="projects.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1920') center/cover no-repeat; padding: 150px 0 100px; position: relative;">
+        <div class="page-header-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(26, 26, 26, 0.9) 0%, rgba(139, 35, 35, 0.8) 100%);"></div>
+        <div class="container" style="position: relative; z-index: 1;">
+            <div class="text-center" data-aos="fade-up">
+                <h1 style="color: white; font-size: 3.5rem; font-weight: 700; margin-bottom: 20px;">Our Laboratory</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb justify-content-center">
+                        <li class="breadcrumb-item"><a href="index.html" style="color: #D4AF37;">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page" style="color: white;">Laboratory</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Laboratory Section -->
+    <section class="laboratory-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="laboratory-content">
+                        <h6 class="section-subtitle">Our Laboratory</h6>
+                        <h2 class="section-title">Advanced Brick Testing Laboratory</h2>
+                        <p class="laboratory-text">Our state-of-the-art in-house testing laboratory is equipped with the latest testing equipment and staffed by certified engineers. Every batch of bricks undergoes comprehensive testing to ensure compliance with national and international standards.</p>
+                        <p class="laboratory-text">The laboratory is NABL accredited and follows ISO 17025 standards for quality management. We conduct over 50 different tests to ensure our bricks meet the highest quality benchmarks.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="laboratory-gallery">
+                        <div class="lab-image">
+                            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600" alt="Laboratory Testing" class="img-fluid rounded-4 shadow-lg">
+                        </div>
+                        <div class="lab-certifications glass-card">
+                            <h4>Laboratory Certifications</h4>
+                            <ul class="cert-list">
+                                <li><i class="fas fa-check text-gold"></i> NABL Accredited</li>
+                                <li><i class="fas fa-check text-gold"></i> ISO 17025 Compliant</li>
+                                <li><i class="fas fa-check text-gold"></i> BIS Standards</li>
+                                <li><i class="fas fa-check text-gold"></i> ASTM Certified</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testing Services Section -->
+    <section class="testing-services-section py-5" style="background: var(--off-white);">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="section-subtitle">Testing Services</h6>
+                <h2 class="section-title">Comprehensive Testing Capabilities</h2>
+                <p class="section-description">Our laboratory offers a wide range of testing services</p>
+            </div>
+            <div class="laboratory-tests">
+                <div class="row g-4">
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="test-item glass-card">
+                            <div class="test-icon">
+                                <i class="fas fa-compress-arrows-alt"></i>
+                            </div>
+                            <div class="test-info">
+                                <h4>Compressive Strength Test</h4>
+                                <p>Testing load-bearing capacity up to 25 MPa using universal testing machine. Ensures bricks can withstand structural loads.</p>
+                                <ul class="test-specs">
+                                    <li><i class="fas fa-check-circle text-gold"></i> As per IS 3495 (Part 1)</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> Digital readout accuracy</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> Automated testing</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="test-item glass-card">
+                            <div class="test-icon">
+                                <i class="fas fa-tint"></i>
+                            </div>
+                            <div class="test-info">
+                                <h4>Water Absorption Test</h4>
+                                <p>Ensuring optimal water resistance properties by measuring water absorption capacity. Critical for durability in wet conditions.</p>
+                                <ul class="test-specs">
+                                    <li><i class="fas fa-check-circle text-gold"></i> As per IS 3495 (Part 2)</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> 24-hour immersion test</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> Precise weighing</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="test-item glass-card">
+                            <div class="test-icon">
+                                <i class="fas fa-thermometer-half"></i>
+                            </div>
+                            <div class="test-info">
+                                <h4>Thermal Conductivity Test</h4>
+                                <p>Measuring heat transfer and insulation properties to ensure optimal thermal performance for energy efficiency.</p>
+                                <ul class="test-specs">
+                                    <li><i class="fas fa-check-circle text-gold"></i> As per IS 3386</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> Heat flow meter method</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> Temperature range: -20°C to 100°C</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="test-item glass-card">
+                            <div class="test-icon">
+                                <i class="fas fa-ruler-combined"></i>
+                            </div>
+                            <div class="test-info">
+                                <h4>Dimensional Accuracy Test</h4>
+                                <p>Precise measurement of brick dimensions using digital calipers and coordinate measuring machines for uniformity.</p>
+                                <ul class="test-specs">
+                                    <li><i class="fas fa-check-circle text-gold"></i> As per IS 1077</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> 0.01mm accuracy</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> 3D measurement capability</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="500">
+                        <div class="test-item glass-card">
+                            <div class="test-icon">
+                                <i class="fas fa-fire-alt"></i>
+                            </div>
+                            <div class="test-info">
+                                <h4>Refractoriness Test</h4>
+                                <p>Testing high-temperature resistance for refractory bricks to ensure performance in extreme heat conditions.</p>
+                                <ul class="test-specs">
+                                    <li><i class="fas fa-check-circle text-gold"></i> As per IS 1528</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> Up to 1800°C testing</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> Pyrometric cone equivalent</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="600">
+                        <div class="test-item glass-card">
+                            <div class="test-icon">
+                                <i class="fas fa-microscope"></i>
+                            </div>
+                            <div class="test-info">
+                                <h4>Chemical Analysis Test</h4>
+                                <p>Comprehensive chemical composition analysis using XRF and other advanced techniques for quality assurance.</p>
+                                <ul class="test-specs">
+                                    <li><i class="fas fa-check-circle text-gold"></i> X-ray fluorescence</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> Elemental analysis</li>
+                                    <li><i class="fas fa-check-circle text-gold"></i> Purity testing</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Section -->
+    <section class="equipment-section py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="section-subtitle">Our Equipment</h6>
+                <h2 class="section-title">Advanced Testing Equipment</h2>
+                <p class="section-description">State-of-the-art machinery for accurate testing</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="equipment-card glass-card text-center">
+                        <i class="fas fa-cogs equipment-icon"></i>
+                        <h4>Universal Testing Machine</h4>
+                        <p>100-ton capacity digital UTM for compressive strength testing with automated data logging.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="equipment-card glass-card text-center">
+                        <i class="fas fa-balance-scale equipment-icon"></i>
+                        <h4>Precision Balance</h4>
+                        <p>High-precision analytical balance with 0.1mg readability for accurate weight measurements.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="equipment-card glass-card text-center">
+                        <i class="fas fa-fire equipment-icon"></i>
+                        <h4>Muffle Furnace</h4>
+                        <p>High-temperature furnace up to 1600°C for refractoriness and thermal testing.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="equipment-card glass-card text-center">
+                        <i class="fas fa-ruler equipment-icon"></i>
+                        <h4>Digital Calipers</h4>
+                        <p>Precision digital measuring instruments with 0.01mm accuracy for dimensional testing.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                    <div class="equipment-card glass-card text-center">
+                        <i class="fas fa-atom equipment-icon"></i>
+                        <h4>XRF Analyzer</h4>
+                        <p>X-ray fluorescence spectrometer for chemical composition analysis of brick materials.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                    <div class="equipment-card glass-card text-center">
+                        <i class="fas fa-temperature-high equipment-icon"></i>
+                        <h4>Thermal Conductivity Meter</h4>
+                        <p>Advanced heat flow meter for measuring thermal insulation properties.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Standards Section -->
+    <section class="quality-standards-section py-5" style="background: var(--charcoal-black); color: white;">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="section-subtitle">Quality Standards</h6>
+                <h2 class="section-title">We Follow International Standards</h2>
+                <p class="section-description">Our testing procedures comply with national and international standards</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="standard-card text-center">
+                        <h3>IS 3495</h3>
+                        <p>Indian Standard for Brick Testing</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="standard-card text-center">
+                        <h3>IS 1077</h3>
+                        <p>Common Burnt Clay Bricks Specification</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="standard-card text-center">
+                        <h3>ASTM C67</h3>
+                        <p>Standard Test Methods for Sampling and Testing Brick</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="standard-card text-center">
+                        <h3>ISO 17025</h3>
+                        <p>General Requirements for Laboratory Competence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5" style="background: var(--gradient-red); color: white;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <h2>Need Third-Party Testing?</h2>
+                    <p style="margin-bottom: 0;">We also offer third-party testing services for external clients. Contact us for testing your brick samples.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end" data-aos="fade-left">
+                    <a href="contact.html" class="btn btn-gold btn-lg">Request Testing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-about">
+                            <h3>Brahma Refectories</h3>
+                            <p>Leading manufacturer of premium quality bricks with advanced testing laboratory. Serving the construction industry for over 25 years with excellence and innovation.</p>
+                            <div class="footer-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-links">
+                            <h4>Quick Links</h4>
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="products.html">Products</a></li>
+                                <li><a href="laboratory.html">Laboratory</a></li>
+                                <li><a href="process.html">Process</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <div class="footer-links">
+                            <h4>Products</h4>
+                            <ul>
+                                <li><a href="products.html">Clay Bricks</a></li>
+                                <li><a href="products.html">Fly Ash Bricks</a></li>
+                                <li><a href="products.html">Refractory Bricks</a></li>
+                                <li><a href="products.html">Fire Bricks</a></li>
+                                <li><a href="products.html">Hollow Bricks</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-contact">
+                            <h4>Contact Info</h4>
+                            <ul>
+                                <li><i class="fas fa-map-marker-alt"></i> Industrial Area, Phase II, Noida</li>
+                                <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+                                <li><i class="fas fa-envelope"></i> info@brahmarefactories.com</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p class="copyright">&copy; 2024 Brahma Refectories. All Rights Reserved.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <p class="footer-legal">
+                            <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="#">Sitemap</a>
+                        </p>
+                    </div>
+                </div>
+                <div class="row mt-2">
+                    <div class="col-md-12 text-center">
+                        <p class="designed-by" style="margin: 0; font-size: 0.9rem; color: rgba(255, 255, 255, 0.6);">
+                            Designed by <a href="https://infiniwebtech.com/" target="_blank" style="color: var(--gold); text-decoration: none;">Infiniweb Technologies</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
